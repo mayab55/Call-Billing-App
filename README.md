@@ -1,20 +1,31 @@
 # Call Billing App
 
-An Android app that helps a small business track phone calls with its client companies and turn them into billable work hours.
+An Android app that helps a small business track work time and phone calls with its clients and turn them into billable hours.
 
-> **Note:** This app is used in production by a real business. The source code is kept private. This repository showcases the project.
+> **Note:** This app is used in production by a real business. The source code is kept private. This repository showcases the project. Screenshots use sample data.
+
+## Screenshots
+<p>
+  <img src="screenshots/clients.jpg" width="250" alt="Clients screen">
+  <img src="screenshots/report.jpg" width="250" alt="Monthly report">
+  <img src="screenshots/location-alert.jpg" width="250" alt="Location alert">
+</p>
 
 ## The Problem
-The business talks with many client companies by phone every day and charges them for the time spent. Calculating how much each client owes for these calls is slow and tedious to do by hand.
+The business works with many clients, by phone and on site, and charges them for the time spent. Calculating how much each client owes is slow and tedious to do by hand.
 
 ## The Solution
-The app logs calls with each client company by phone number, calculates the time per call, and produces billing reports that show how much each client owes.
+The app tracks calls and on-site work for each client and produces billing reports that show how much time was spent and how much each client owes.
 
 ## Features
-- **Client management:** each client company is linked to its phone numbers
-- **Call logging:** calls are matched to the right client automatically
-- **Per-minute billing:** call time is converted into billable hours
-- **Billing reports:** a clear summary of how much each client owes
+- **Client management** with each client's phone numbers and work location
+- **On-site work timer** that knows when you are at a client's location
+- **Automatic stop:** when you leave the client's location, the app sends a notification and stops the timer if you don't return
+- **Call log import** from the office phone (PDF or Excel)
+- **Monthly report** per client, with total time in hours and minutes, number of calls and work sessions
+- **Date range and client filters** for reports
+- **Manual work entries** for work that wasn't tracked automatically
+- **Export to Excel**
 - **Local database:** all data is stored on the device
 
 ## My Role
@@ -27,6 +38,7 @@ I built the app end to end as an independent project:
 ## Technologies
 - Kotlin
 - Android (Android Studio)
+- Location services and notifications
 - Local database
 - iOS version in progress (Xcode)
 
