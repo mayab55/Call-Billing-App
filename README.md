@@ -31,4 +31,4 @@ I built the app end to end as an independent project:
 - iOS version in progress (Xcode)
 
 ## Status
-✅ In daily use by a business · 🛠 Actively maintained · 📱 iOS version in development
+In daily use by a business, actively maintained, iOS version in development.
