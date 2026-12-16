@@ -1,4 +1,4 @@
-# Call Billing App 📞
+# Call Billing App
 
 An Android app that helps a small business track phone calls with its client companies and turn them into billable work hours.
 
